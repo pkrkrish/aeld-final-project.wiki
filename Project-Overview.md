@@ -39,7 +39,7 @@ Selected Build System: [Buildroot](https://buildroot.org/)
 Rationale: Provides a lightweight, fast, and fully deterministic mechanism for building cross-compilation toolchains, custom Linux kernel images, and minimal compressed root filesystems tailored specifically to resource-constrained hardware without unnecessary overhead.
 
 
-3. Hardware Platform Selected
+##3. Hardware Platform Selected
 Hardware Platform: [Raspberry Pi 5 (8GB)](https://www.raspberrypi.com/products/raspberry-pi-5/)
 
 Support Details: Supported via standard Buildroot ARM64 defconfigs and upstream Raspberry Pi kernel/firmware repositories.
@@ -49,7 +49,7 @@ Support Details: Supported via standard Buildroot ARM64 defconfigs and upstream 
 [Raspberry Pi Linux Kernel Documentation](https://www.raspberrypi.com/documentation/computers/linux_kernel.html)
 
 
-4. Open Source Projects Intended to be Used
+##4. Open Source Projects Intended to be Used
 [Buildroot Base System](https://buildroot.org/): Main cross-compilation framework used to generate rootfs and toolchains.
 
 [Video4Linux2 (v4l2-utils)](https://www.google.com/search?q=https://git.linuxtv.org/v4l2-utils.git): Used for camera video stream capture and hardware device abstraction.
