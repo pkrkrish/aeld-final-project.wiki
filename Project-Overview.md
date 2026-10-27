@@ -31,14 +31,14 @@ Welcome to the aeld-final-project wiki!
 |  |  * Telemetry Logger Thread (POSIX Clocks & SCHED_FIFO Priority)               |  |
 |  +-----------------------------------------------------------------------------+  |
 +-----------------------------------------------------------------------------------+
-
-2. Target Build System
+```
+## 2. Target Build System
 Selected Build System: [Buildroot](https://buildroot.org/)
 
 Rationale: Provides a lightweight, fast, and fully deterministic mechanism for building cross-compilation toolchains, custom Linux kernel images, and minimal compressed root filesystems tailored specifically to resource-constrained hardware without unnecessary overhead.
 
 
-##3. Hardware Platform Selected
+## 3. Hardware Platform Selected
 Hardware Platform: [Raspberry Pi 5 (8GB)](https://www.raspberrypi.com/products/raspberry-pi-5/)
 
 Support Details: Supported via standard Buildroot ARM64 defconfigs and upstream Raspberry Pi kernel/firmware repositories.
