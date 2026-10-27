@@ -83,3 +83,7 @@ Myself
 
 Responsibilities: Architecture design, Buildroot configuration, kernel custom defconfigs, POSIX multi-threaded C++ application implementation, real-time tuning, and system validation.
 
+---
+## 10. Schedule & Tracking
+* 👉 **[View Project Schedule & Sprint Plan](./Schedule)**
+
