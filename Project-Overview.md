@@ -33,7 +33,7 @@ Welcome to the aeld-final-project wiki!
 +-----------------------------------------------------------------------------------+
 
 
-2. Target Build System
+## 2. Target Build System
 Selected Build System: [Buildroot](https://buildroot.org/)
 
 Rationale: Provides a lightweight, fast, and fully deterministic mechanism for building cross-compilation toolchains, custom Linux kernel images, and minimal compressed root filesystems tailored specifically to resource-constrained hardware without unnecessary overhead.
