@@ -20,7 +20,7 @@
 ## 3. Sprint 1 Deliverables & Issues
 
 ### Issue #1: Raspberry Pi 5 Buildroot Toolchain & Kernel Setup
-* **Assignee:** Pravin Radhakrishnan
+* **Assignee:** Myself
 * **Status:** In Progress 
 * **Dependencies / Blockers:** None.
 * **Description:** Initialize and configure the Buildroot environment for the Raspberry Pi 5 target architecture (`bcm2712`), establish a custom kernel defconfig, and verify successful cross-compilation of the root filesystem.
