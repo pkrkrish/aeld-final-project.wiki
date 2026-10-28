@@ -3,7 +3,7 @@
 ## 1. Project Management Infrastructure
 * **Main Project Repository:** [aeld-final-project GitHub Repository](https://github.com/pkrkrish/aeld-final-project)
 * **GitHub Projects Board:** [View Live Kanban & Schedule Board](https://github.com/users/pkrkrish/projects/1)
-* **Team Members:** Pravin Radhakrishnan (Sole Developer)
+* **Team Members:** Self (Sole Developer)
 
 ---
 
