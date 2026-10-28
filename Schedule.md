@@ -20,7 +20,7 @@
 ## 3. Sprint 1 Deliverables & Issues
 
 ### Issue #1: Raspberry Pi 5 Buildroot Toolchain & Kernel Setup
-* **Assignee:** Pravin Radhakrishnan
+* **Assignee:** Self
 * **Status:** In Progress (Active build configuration underway; toolchain target `aarch64` configured, initial defconfig test compiles successfully on Ubuntu 22.04 LTS host).
 * **Dependencies / Blockers:** None (Initial foundational task).
 * **Description:** Initialize and configure the Buildroot environment for the Raspberry Pi 5 target architecture (`bcm2712`), establish a custom kernel defconfig, and verify successful cross-compilation of the minimal root filesystem.
