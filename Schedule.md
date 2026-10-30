@@ -15,9 +15,9 @@
 | **Execute Initial Build #2** | Self | 🟣 Done | Sprint 1 |
 | **Write Device Driver Kernel Module #3** | Self | 🟣 Done | Sprint 1 |
 | **Acquire Hardware #4** | Self | 🟣 Done | Sprint 1 |
-| **Implement v4l2 Camera Stream Pipeline #5** | Self | 🟢 Todo | Sprint 2 |
-| **Setup POSIX Message Queue IPC #6** | Self | 🟢 Todo | Sprint 2 |
-| **Integrate OpenCV Frame Sharpening #7** | Self | 🟢 Todo | Sprint 2|
+| **Implement v4l2 Camera Stream Pipeline #5** | Self | 🟣 Done | Sprint 2 |
+| **Setup POSIX Message Queue IPC #6** | Self | 🟣 Done | Sprint 2 |
+| **Integrate OpenCV Frame Sharpening #7** | Self | 🟣 Done | Sprint 2|
 | **Configure SCHED_FIFO Real-Time Threading #8** | Self | 🟢 Todo | Sprint 3 |
 | **Benchmark Timing & Determinism #9** | Self | 🟢 Todo | Sprint 3 |
 | **Final System Integration & Polish #10** | Self | 🟢 Todo | Sprint 3 |
