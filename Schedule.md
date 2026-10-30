@@ -12,8 +12,8 @@
 | Title | Assignees | Status | Sprint |
 | :--- | :--- | :--- | :--- |
 | **Create Project Skeleton #1** | Self | 🟣 Done| Sprint 1 |
-| **Execute Initial Build #2** | Self | 🟡 In Progress | Sprint 1 |
-| **Write Device Driver Kernel Module #3** | Self | 🟢 Todo | Sprint 1 |
+| **Execute Initial Build #2** | Self | 🟣 Done | Sprint 1 |
+| **Write Device Driver Kernel Module #3** | Self | 🟣 Done | Sprint 1 |
 | **Acquire Hardware #4** | Self | 🟣 Done | Sprint 1 |
 | **Implement v4l2 Camera Stream Pipeline #5** | Self | 🟢 Todo | Sprint 2 |
 | **Setup POSIX Message Queue IPC #6** | Self | 🟢 Todo] | Sprint 2 |
