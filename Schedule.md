@@ -6,9 +6,9 @@
 * **Team Members:** Self (Sole Developer)
 
 
-  **[Back to Project Overview Wiki Page](./Project-Overview)**
+  **[Project Overview Wiki Page](./Project-Overview)**
 
-* 📹 **[Final Project Video Demo](https://github.com/pkrkrish/aeld-final-project/wiki/Final-Project-Video-&-Technical-Overview)**
+* 📹 **[Final Project Video Demo](https://github.com/pkrkrish/aeld-final-project/wiki/Final-Project-Video)**
 ---
 
 ## 2. Project Schedule (GitHub Projects Table View)
