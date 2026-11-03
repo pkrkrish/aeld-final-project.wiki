@@ -2,6 +2,8 @@
 📹 Video Demonstration Link
 Google Drive Video: [Watch Final Project Video Demo](https://drive.google.com/file/d/1pQyhY-OIJ8gePJAfhCuWHSmWWkw4oMbX/view) 
 
+* 👉 **[View Project Schedule & Sprint Plan](./Schedule)**
+
 ## 1. Project Architecture & Scope
 This project implements a high-performance, real-time multi-threaded video frame processing pipeline targeted for the Raspberry Pi 5 (8GB) running a custom embedded Linux distribution built via Buildroot. The architecture combines kernel-level video streaming interfaces, inter-thread synchronization queues, accelerated image processing, and deterministic real-time scheduling.
 
