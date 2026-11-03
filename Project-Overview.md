@@ -3,6 +3,8 @@ Welcome to the aeld-final-project wiki!
 
 * 👉 **[View Project Schedule & Sprint Plan](./Schedule)**
 
+* 📹 **[Final Project Video Demo](https://github.com/pkrkrish/aeld-final-project/wiki/Final-Project-Video-&-Technical-Overview)**
+
 ## 1. Project Goals and Motivation
 - **Objective:** Design, cross-compile, and deploy an embedded Linux platform using Buildroot for the Raspberry Pi 5. The system hosts a deterministic multi-threaded application (real-time video frame capture and image processing pipeline) using POSIX threads, IPC message queues, and rate-monotonic real-time scheduling policies.
 - **Motivation:** Demonstrate complete control over the embedded stack—from customized bootloaders and minimal root filesystems to low-level real-time C/C++ user-space application pipelines on modern ARM64 target hardware.
