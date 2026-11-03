@@ -7,6 +7,8 @@
 
 
   **[Back to Project Overview Wiki Page](./Project-Overview)**
+
+* 📹 **[Final Project Video Demo](https://github.com/pkrkrish/aeld-final-project/wiki/Final-Project-Video-&-Technical-Overview)**
 ---
 
 ## 2. Project Schedule (GitHub Projects Table View)
