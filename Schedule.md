@@ -6,7 +6,7 @@
 * **Team Members:** Self (Sole Developer)
 
 
-**[Back to Project Overview Wiki Page](./Project-Overview)**
+  **[Back to Project Overview Wiki Page](./Project-Overview)**
 ---
 
 ## 2. Project Schedule (GitHub Projects Table View)
