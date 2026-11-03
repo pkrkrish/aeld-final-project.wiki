@@ -6,6 +6,8 @@ Google Drive Video: [Watch Final Project Video Demo](https://drive.google.com/fi
 
 * 👉 **[Project Overview Wiki Page](./Project-Overview)**
 
+* **Main Project Repository:** [aeld-final-project GitHub Repository](https://github.com/pkrkrish/aeld-final-project)
+
 ## 1. Project Architecture & Scope
 This project implements a high-performance, real-time multi-threaded video frame processing pipeline targeted for the Raspberry Pi 5 (8GB) running a custom embedded Linux distribution built via Buildroot. The architecture combines kernel-level video streaming interfaces, inter-thread synchronization queues, accelerated image processing, and deterministic real-time scheduling.
 
